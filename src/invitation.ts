@@ -31,4 +31,5 @@ export const INVITATION = {
 } as const;
 
 // Web app URL from Apps Script (Deploy > New deployment > Web app). It ends with /exec.
-export const GOOGLE_SCRIPT_URL: string = "";
+export const GOOGLE_SCRIPT_URL: string =
+  "https://script.google.com/macros/s/AKfycbwMXL1Lwy8EmYABAwUjOpXhXfPEuTjYEVnWZ0q-Jj1dqR94vthT4rjigPxog7iL23qr/exec";
